@@ -2,7 +2,7 @@ const icon = document.getElementById("menu-icon")
 const links = document.getElementById("links")
 
 icon.addEventListener("click",()=>{
-    if(links.style.display=="none"){
+    if(getComputedStyle(links).display === "none"){
         icon.innerHTML = '<img src="image and icon/x.svg" alt="Menu">';
         links.style.display="flex"
     }
