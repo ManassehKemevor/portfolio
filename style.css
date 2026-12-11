@@ -220,7 +220,7 @@
     position: relative;
 }
 
-/* Small blue underline */
+
 #intro-head::after {
     content: "";
     display: block;
@@ -260,4 +260,71 @@
 #profile-round:hover {
     transform: scale(1.05);
     box-shadow: 0 8px 25px rgba(37, 99, 235, 0.2);
+}
+
+
+/* EDUCATION SECTION */
+#education {
+    width: 100%;
+    padding: 50px 6%;
+    background-color: #F8FAFC;
+}
+
+/* SECTION HEADING */
+#education h2 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #172033;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#education h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    background-color: #2563EB;
+    border-radius: 5px;
+    margin: 10px auto 0;
+}
+
+
+.education-content {
+    width: 100%;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-left: 4px solid #2563EB;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+
+.education-content h3 {
+    font-size: 1.25rem;
+    color: #172033;
+    font-weight: 750;
+    margin-bottom: 8px;
+}
+
+
+.education-content h4 {
+    font-size: 0.95rem;
+    color: #2563EB;
+    font-weight: 600;
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+
+.education-content p {
+    font-size: 0.93rem;
+    line-height: 1.8;
+    color: #64748B;
+    margin-bottom: 15px;
+}
+
+.education-content p:last-child {
+    margin-bottom: 0;
 }
