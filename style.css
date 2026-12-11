@@ -187,3 +187,77 @@
     letter-spacing: 1px;
     text-align: center;
 }
+
+
+
+/* =======aboutttttt */
+
+
+#about {
+    width: 100%;
+    min-height: 70vh;
+    padding: 50px 6%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 35px;
+}
+
+
+#intro {
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+}
+
+#intro-head {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #172033;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+/* Small blue underline */
+#intro-head::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    background-color: #2563EB;
+    border-radius: 5px;
+    margin: 10px auto 0;
+}
+
+#intro p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    color: #64748B;
+}
+
+/* PROFILE IMAGE */
+#profile-round {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid rgba(37, 99, 235, 0.12);
+    flex-shrink: 0;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+
+#profile-round img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+#profile-round:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.2);
+}
