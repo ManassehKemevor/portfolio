@@ -697,3 +697,23 @@
     background-color: #1D4ED8;
     transform: translateY(-3px);
 }
+
+
+/* bigscreen */
+@media screen and (min-width: 768px) {
+  #links {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    background-color: transparent;
+    border-top: none;
+    box-shadow: none;
+    width: auto;
+  }
+
+  #menu-icon {
+    display: none;
+  }
+}
